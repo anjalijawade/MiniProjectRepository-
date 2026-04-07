@@ -185,3 +185,4 @@ php -S localhost:8000
 - README documents structure, setup, run instructions, and clarifies the intentional credential storage change.
 
 Enjoy exploring the Student CRM demo! 🎓
+# MiniProjectRepository-
